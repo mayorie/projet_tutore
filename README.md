@@ -1,15 +1,15 @@
 # Projet : nom du projet
 
-##Description : 
+## Description : 
 
-##Lore détaillé :
+## Lore détaillé :
 
 
-##Partie dévelloppement : 
+## Partie dévelloppement : 
 
-###Difficultés rencontrés :
+### Difficultés rencontrés :
 
-###Explication d'architecture : 
+### Explication d'architecture : 
 
 MyGameProject/
 ├── Assets/
@@ -72,7 +72,8 @@ MyGameProject/
 Nom_de_folder = nom/
 Nom_de_fichier = nom.extension
 
-###Explication de code : 
+### Explication de code : 
+
 
 
 
