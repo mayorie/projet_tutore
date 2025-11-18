@@ -77,9 +77,11 @@ Nom_de_fichier = nom.extension
 #### système d'affichage des dialogues
 
 #### gestion de sauvegarde/où en est l'utilisateur dans les dialogues
+Via un trigger à certain moments clés qui nous ferons passé aux prochains messages, ce compteur sera sauvegardé dans un fichier appart.
 
 #### déplacement : flèche sur l'écran qui nous déplace à une autre scene
 
 #### intéraction avec des items
 
 L'intéraction avec des items se feraen passant par les argument ou en paramètres de la fonction, en fonction du paramettre on fait des choses différentes.
+
