@@ -1,0 +1,16 @@
+{
+    "objects": [
+        {
+            "name": "Clé rouge",
+            "collected": false
+        },
+        {
+            "name": "Carte",
+            "collected": false
+        },
+        {
+            "name": "Épée",
+            "collected": false
+        }
+    ]
+}
