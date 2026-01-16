@@ -1,9 +1,24 @@
 fileFormatVersion: 2
-guid: 57e25cd739eb6f4459bc24e0ded91237
+guid: daa146b3f4905714a9725af3f3d71963
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_Montagne
+    second: {fileID: 2100000, guid: aa164e507a992b14ba63135b16541c1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_Plaine.004
+    second: {fileID: 2100000, guid: f5da213fed8de0d4bb46183da3e48e72, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: f9b4353b0fb145340b1773244aa352e3, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
