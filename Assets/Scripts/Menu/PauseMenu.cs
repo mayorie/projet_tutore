@@ -45,25 +45,20 @@ public class PauseMenu : MonoBehaviour
 
     public void SauvegarderPartie()
     {
-        // 1. Récupérer le nom du joueur stocké lors du chargement ou de la création
+        //Récupérer le nom du joueur stocké lors du chargement ou de la création
         string nomDuJoueur = PlayerPrefs.GetString("Joueur", "JoueurInconnu");
 
-        // 2. Créer l'objet de données avec les infos actuelles
+        //Créer l'objet de données avec les infos actuelles
         EnregistrementDonnees save = new EnregistrementDonnees();
         save.NomJoueur = nomDuJoueur;
         save.Niveau = SceneManager.GetActiveScene().buildIndex; // Sauvegarde l'index de la scène actuelle
 
-        // 3. Préparer le chemin du fichier (identique à Menu.cs)
+        //Récupérer le chemin du fichier
         string dossier = Path.Combine(Application.persistentDataPath, "Sauvegarde");
         string cheminComplet = Path.Combine(dossier, nomDuJoueur + ".json");
 
-        // 4. Convertir en JSON et écrire le fichier
+        //Convertir en JSON et écrire le fichier
         string json = JsonUtility.ToJson(save);
-
-        if (!Directory.Exists(dossier))
-        {
-            Directory.CreateDirectory(dossier);
-        }
 
         File.WriteAllText(cheminComplet, json);
 
