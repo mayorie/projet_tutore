@@ -69,6 +69,10 @@ public class Menu : MonoBehaviour
             // Sauvegarder le fichier JSON avec le nom du joueur 
             File.WriteAllText(cheminComplet, json);
 
+            // Stocker le nom du joueur pour la sauvegarde
+            PlayerPrefs.SetString("Joueur", Nom);
+            PlayerPrefs.Save();
+
             // si pas de nom de scene renseigne
             if (nomPremiereScene == "")
             {
