@@ -1,0 +1,40 @@
+{
+  "dialogues": [
+    {
+      "ID": 1,
+      "Nom": "Narrateur",
+      "Texte": "Vous arrivez devant un belle Cathédrale, une femme mennaçante s'approche de vous.",
+      "Portrait": "",
+      "Fond": "FondGrotte"
+    },
+    {
+      "ID": 2,
+      "Nom": "Sylkabe",
+      "Texte": "Bonjour.",
+      "Portrait": "Sylkabe",
+      "Fond": "fond1"
+    },
+    {
+      "ID": 3,
+      "Nom": "Sylkabe",
+      "Texte": "Comment allez vous, Remortel ?",
+      "Portrait": "Sylkabe",
+      "Fond": "fond1"
+    },
+    {
+      "ID": 4,
+      "Nom": "Vous",
+      "Texte": "Je vais bien.",
+      "Portrait": "Sylkabe",
+      "Fond": "fond1"
+    },
+    {
+      "ID": 5,
+      "Nom": "Vous",
+      "Texte": "Mal, mais cela n'est que temporaire.",
+      "Portrait": "Sylkabe",
+      "Fond": "fond1"
+    }
+
+  ]
+}
