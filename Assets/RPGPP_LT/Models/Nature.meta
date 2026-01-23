@@ -1,7 +1,13 @@
 fileFormatVersion: 2
+<<<<<<<< Updated upstream:Assets/RPGPP_LT/Models/Nature.meta
 guid: 0411daae2008b22408fa9a2285a99184
 folderAsset: yes
 timeCreated: 1559921417
+========
+guid: 5895e5cef1e6ad9419b6d721edfe6754
+folderAsset: yes
+timeCreated: 1559921205
+>>>>>>>> Stashed changes:Assets/RPGPP_LT/Models.meta
 licenseType: Store
 DefaultImporter:
   userData: 
