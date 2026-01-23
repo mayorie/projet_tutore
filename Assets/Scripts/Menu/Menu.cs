@@ -55,6 +55,7 @@ public class Menu : MonoBehaviour
             EnregistrementDonnees save = new EnregistrementDonnees();
             save.NomJoueur = Nom;
             save.Niveau = 1;
+            save.IdDialogue = 0; // ID du dialogue de départ
 
             string dossier = Path.Combine(Application.persistentDataPath, "Sauvegarde");
             string cheminComplet = Path.Combine(dossier, Nom + ".json");
@@ -155,6 +156,9 @@ public class Menu : MonoBehaviour
 
             // Si Niveau 1 correspond à l'Index 1 du Build Settings :
             SceneManager.LoadScene(data.Niveau);
+
+            // charger la suite du dialogue
+            DialogueStartData.startID = data.IdDialogue;
 
             // OU si tes scènes s'appellent "Niveau1", "Niveau2"
             // SceneManager.LoadScene("Niveau" + data.Niveau);

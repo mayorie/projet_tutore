@@ -53,6 +53,18 @@ public class PauseMenu : MonoBehaviour
         save.NomJoueur = nomDuJoueur;
         save.Niveau = SceneManager.GetActiveScene().buildIndex; // Sauvegarde l'index de la scène actuelle
 
+        // sauvegarder l'ID du dialogue actuel si nécessaire
+
+        DialogueManager dialogueInstance = FindObjectOfType<DialogueManager>();
+        if (dialogueInstance != null)
+        {
+            save.IdDialogue = dialogueInstance.ObtenirIdDialogueActuel();
+        }
+        else
+        {
+            save.IdDialogue = 0; // ou une valeur par défaut appropriée
+        }
+
         //Récupérer le chemin du fichier
         string dossier = Path.Combine(Application.persistentDataPath, "Sauvegarde");
         string cheminComplet = Path.Combine(dossier, nomDuJoueur + ".json");
