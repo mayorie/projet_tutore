@@ -13,7 +13,7 @@ public class DialogueManager : MonoBehaviour
     public Image backgroundImage;
 
     private DialogueData data;
-    private DialogueLine currentDialogue;
+    public DialogueLine currentDialogue;
 
     [Header("Choices")]
     public GameObject choicePanel;          // le panel entier des choix
@@ -41,7 +41,7 @@ public class DialogueManager : MonoBehaviour
         }
     }
 
-    void LoadDialogueByID(int id)
+    public void LoadDialogueByID(int id)
     {
         foreach (DialogueLine d in data.dialogues)
         {
