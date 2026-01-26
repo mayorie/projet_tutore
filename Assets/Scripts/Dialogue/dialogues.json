@@ -2,38 +2,423 @@
   "dialogues": [
     {
       "ID": 1,
-      "Nom": "Narrateur",
-      "Texte": "Vous arrivez devant un belle Cathédrale, une femme mennaçante s'approche de vous.",
+      "Nom": "Frida",
+      "Texte": "Je m'appelle Frida. Laisse-moi te raconter mon histoire.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 2,
+      "Nom": "Frida",
+      "Texte": "Avant tout ça, j'étais un homme libre. Ma passion, c'était l'escalade.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 3,
+      "Nom": "Frida",
+      "Texte": "Je passais mes journées accroché aux falaises, à défier le vide.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 4,
+      "Nom": "Frida",
+      "Texte": "Chaque sommet atteint me donnait l'impression d'exister vraiment.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 5,
+      "Nom": "Frida",
+      "Texte": "Puis un jour... tout a basculé.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 6,
+      "Nom": "Frida",
+      "Texte": "Une prise a cédé. Une chute. Une douleur insupportable.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 7,
+      "Nom": "Frida",
+      "Texte": "Quand je me suis réveillé à l'hôpital, on m'a annoncé que j'avais perdu une jambe.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 8,
+      "Nom": "Frida",
+      "Texte": "À cet instant, j'ai eu l'impression qu'on m'arrachait bien plus que mon corps.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 9,
+      "Nom": "Frida",
+      "Texte": "On m'a parlé de rééducation, de prothèses, de patience...",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 10,
+      "Nom": "Frida",
+      "Texte": "Mais rien ne comblait le vide que je ressentais.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 11,
+      "Nom": "Frida",
+      "Texte": "Les jours sont devenus lourds. Les nuits encore pires.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 12,
+      "Nom": "Frida",
+      "Texte": "Sans m'en rendre compte, je suis tombé dans une profonde dépression.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 13,
+      "Nom": "Frida",
+      "Texte": "Je ne sortais presque plus. Je ne voyais plus personne.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 14,
+      "Nom": "Frida",
+      "Texte": "J'avais perdu tout espoir.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 15,
+      "Nom": "Frida",
+      "Texte": "Jusqu'au jour où j'ai entendu parler d'un lieu étrange...",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 16,
+      "Nom": "Frida",
+      "Texte": "Un endroit nommé le Mont Lotus.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 17,
+      "Nom": "Frida",
+      "Texte": "Certains disaient qu'il accomplissait des miracles.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 18,
+      "Nom": "Frida",
+      "Texte": "Au début, je n'y croyais pas... mais l'idée s'est mise à grandir en moi.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 19,
+      "Nom": "Frida",
+      "Texte": "Et si c'était ma dernière chance ?",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 20,
+      "Nom": "Frida",
+      "Texte": "Alors j'ai pris une décision : partir à la recherche du Mont Lotus.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 21,
+      "Nom": "Frida",
+      "Texte": "Le voyage était difficile, long, et épuisant.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 22,
+      "Nom": "Frida",
+      "Texte": "Puis un jour... le sol s'est effondré sous mes pieds.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 23,
+      "Nom": "Frida",
+      "Texte": "Je suis tombé dans une grotte sombre et froide.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 24,
+      "Nom": "Frida",
+      "Texte": "J'ai appelé à l'aide... mais personne ne répondait.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 25,
+      "Nom": "Frida",
+      "Texte": "Peu à peu, mes forces m'ont abandonné.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 26,
+      "Nom": "Frida",
+      "Texte": "Puis... le noir complet.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 27,
+      "Nom": "Frida",
+      "Texte": "Mais maintenant... j'ouvre les yeux à nouveau.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 28,
+      "Nom": "Narration",
+      "Texte": "Vous vous réveillez au fond d'une grotte.",
+      "Portrait": "",
+      "Fond": "FondNoir"
+    },
+    {
+      "ID": 29,
+      "Nom": "Frida",
+      "Texte": "Ma tête... j'ai l'impression qu'elle va exploser.",
       "Portrait": "",
       "Fond": "FondGrotte"
     },
     {
-      "ID": 2,
-      "Nom": "Sylkabe",
-      "Texte": "Bonjour.",
-      "Portrait": "Sylkabe",
-      "Fond": "fond1"
+      "ID": 30,
+      "Nom": "Frida",
+      "Texte": "Où est-ce que je suis tombé...",
+      "Portrait": "",
+      "Fond": "FondGrotte"
     },
     {
-      "ID": 3,
-      "Nom": "Sylkabe",
-      "Texte": "Comment allez vous, Remortel ?",
-      "Portrait": "Sylkabe",
-      "Fond": "fond1"
+      "ID": 31,
+      "Nom": "Frida",
+      "Texte": "Il fait froid... et sombre.",
+      "Portrait": "",
+      "Fond": "FondGrotte"
     },
     {
-      "ID": 4,
-      "Nom": "Vous",
-      "Texte": "Je vais bien.",
-      "Portrait": "Sylkabe",
-      "Fond": "fond1"
+      "ID": 32,
+      "Nom": "Frida",
+      "Texte": "Je dois me lever... rester ici ne m'aidera pas.",
+      "Portrait": "",
+      "Fond": "FondGrotte"
     },
     {
-      "ID": 5,
-      "Nom": "Vous",
-      "Texte": "Mal, mais cela n'est que temporaire.",
-      "Portrait": "Sylkabe",
-      "Fond": "fond1"
+      "ID": 33,
+      "Nom": "Frida",
+      "Texte": "Chaque mouvement me fait souffrir...",
+      "Portrait": "",
+      "Fond": "FondGrotte"
+    },
+    {
+      "ID": 34,
+      "Nom": "Frida",
+      "Texte": "Il y a une faible lumière là-bas...",
+      "Portrait": "",
+      "Fond": "FondGrotte"
+    },
+    {
+      "ID": 35,
+      "Nom": "Frida",
+      "Texte": "Peut-être une sortie.",
+      "Portrait": "",
+      "Fond": "FondGrotte"
+    },
+    {
+      "ID": 36,
+      "Nom": "Frida",
+      "Texte": "Je dois continuer... même si c'est difficile.",
+      "Portrait": "",
+      "Fond": "FondGrotte"
+    },
+    {
+      "ID": 37,
+      "Nom": "Frida",
+      "Texte": "L'air devient plus frais...",
+      "Portrait": "",
+      "Fond": "FondGrotte"
+    },
+    {
+      "ID": 38,
+      "Nom": "Frida",
+      "Texte": "Je crois que... je vois le ciel.",
+      "Portrait": "",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 39,
+      "Nom": "Frida",
+      "Texte": "La lumière... ça fait si longtemps.",
+      "Portrait": "",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 40,
+      "Nom": "Frida",
+      "Texte": "Cet endroit est... étrangement paisible.",
+      "Portrait": "",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 41,
+      "Nom": "???",
+      "Texte": "Tu es enfin réveillé.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 42,
+      "Nom": "Frida",
+      "Texte": "Qui est là ?!",
+      "Portrait": "",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 43,
+      "Nom": "???",
+      "Texte": "N'aie pas peur.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 44,
+      "Nom": "Frida",
+      "Texte": "Je... je ne vous avais pas vue.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 45,
+      "Nom": "Femme inconnue",
+      "Texte": "C'est normal. Peu de gens remarquent ma présence au début.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 46,
+      "Nom": "Frida",
+      "Texte": "Où suis-je exactement ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 47,
+      "Nom": "Femme inconnue",
+      "Texte": "Tu es arrivé là où ton cœur voulait te mener.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 48,
+      "Nom": "Frida",
+      "Texte": "Mon cœur...?",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 49,
+      "Nom": "Femme inconnue",
+      "Texte": "Je m'appelle Utahime.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 50,
+      "Nom": "Frida",
+      "Texte": "Utahime...",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 51,
+      "Nom": "Utahime",
+      "Texte": "Oui. Et toi, tu t'appelles Frida.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 52,
+      "Nom": "Frida",
+      "Texte": "Comment connaissez-vous mon nom ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 53,
+      "Nom": "Utahime",
+      "Texte": "Ici, les âmes parlent avant les mots.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 54,
+      "Nom": "Frida",
+      "Texte": "Alors dites-moi... où sommes-nous ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 55,
+      "Nom": "Utahime",
+      "Texte": "Bienvenue au Mont Lotus.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 56,
+      "Nom": "Frida",
+      "Texte": "Le... Mont Lotus ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 57,
+      "Nom": "Utahime",
+      "Texte": "Oui. L'endroit que tu cherchais depuis si longtemps.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 58,
+      "Nom": "Frida",
+      "Texte": "Alors ce n'était pas qu'une légende...",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 59,
+      "Nom": "Utahime",
+      "Texte": "Non. Mais ce que tu y trouveras dépendra uniquement de toi.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
+    },
+    {
+      "ID": 60,
+      "Nom": "Frida",
+      "Texte": "Alors... guide-moi.",
+      "Portrait": "UtaP1",
+      "Fond": "FondHorsGrotte"
     }
 
   ]

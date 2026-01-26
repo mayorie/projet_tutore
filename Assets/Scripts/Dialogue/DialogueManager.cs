@@ -2,6 +2,7 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -24,9 +25,13 @@ public class DialogueManager : MonoBehaviour
 
     Dictionary<int, (string, int, string, int)> dialogueChoices = new Dictionary<int, (string, int, string, int)>
 {
-    { 3, ("Bien", 4, "Mal", 5) }
+    { 300, ("Bien", 400, "Mal", 500) }
 };
-
+    public int ObtenirIdDialogueActuel()
+    {
+        // Cette méthode retourne l'ID du dialogue actuel
+        return currentDialogue != null ? currentDialogue.ID : -1;
+    }
     void Start()
     {
         data = JsonUtility.FromJson<DialogueData>(dialogueJSON.text);
@@ -110,9 +115,9 @@ public class DialogueManager : MonoBehaviour
         // LOGIQUE CENTRALE MODIFIABLE
         // Exemple simple pour l’instant :
 
-        if (currentDialogue.ID == 3)
+        if (currentDialogue.ID == 300)
         {
-            ShowChoices(3);
+            ShowChoices(300);
             return;
         }
 
@@ -120,6 +125,120 @@ public class DialogueManager : MonoBehaviour
             LoadDialogueByID(2);
         else if (currentDialogue.ID == 2)
             LoadDialogueByID(3);
+        else if (currentDialogue.ID == 3)
+            LoadDialogueByID(4);
+        else if (currentDialogue.ID == 4)
+            LoadDialogueByID(5);
+        else if (currentDialogue.ID == 5)
+            LoadDialogueByID(6);
+        else if (currentDialogue.ID == 6)
+            LoadDialogueByID(7);
+        else if (currentDialogue.ID == 7)
+            LoadDialogueByID(8);
+        else if (currentDialogue.ID == 8)
+            LoadDialogueByID(9);
+        else if (currentDialogue.ID == 9)
+            LoadDialogueByID(10);
+        else if (currentDialogue.ID == 10)
+            LoadDialogueByID(11);
+        else if (currentDialogue.ID == 11)
+            LoadDialogueByID(12);
+        else if (currentDialogue.ID == 12)
+            LoadDialogueByID(13);
+        else if (currentDialogue.ID == 13)
+            LoadDialogueByID(14);
+        else if (currentDialogue.ID == 14)
+            LoadDialogueByID(15);
+        else if (currentDialogue.ID == 15)
+            LoadDialogueByID(16);
+        else if (currentDialogue.ID == 16)
+            LoadDialogueByID(17);
+        else if (currentDialogue.ID == 17)
+            LoadDialogueByID(18);
+        else if (currentDialogue.ID == 18)
+            LoadDialogueByID(19);
+        else if (currentDialogue.ID == 19)
+            LoadDialogueByID(20);
+        else if (currentDialogue.ID == 20)
+            LoadDialogueByID(21);
+        else if (currentDialogue.ID == 21)
+            LoadDialogueByID(22);
+        else if (currentDialogue.ID == 22)
+            LoadDialogueByID(23);
+        else if (currentDialogue.ID == 23)
+            LoadDialogueByID(24);
+        else if (currentDialogue.ID == 24)
+            LoadDialogueByID(25);
+        else if (currentDialogue.ID == 25)
+            LoadDialogueByID(26);
+        else if (currentDialogue.ID == 26)
+            LoadDialogueByID(27);
+        else if (currentDialogue.ID == 27)
+            LoadDialogueByID(28);
+        else if (currentDialogue.ID == 28)
+            LoadDialogueByID(29);
+        else if (currentDialogue.ID == 29)
+            LoadDialogueByID(30);
+        else if (currentDialogue.ID == 30)
+            LoadDialogueByID(31);
+        else if (currentDialogue.ID == 31)
+            LoadDialogueByID(32);
+        else if (currentDialogue.ID == 32)
+            LoadDialogueByID(33);
+        else if (currentDialogue.ID == 33)
+            LoadDialogueByID(34);
+        else if (currentDialogue.ID == 34)
+            LoadDialogueByID(35);
+        else if (currentDialogue.ID == 35)
+            LoadDialogueByID(36);
+        else if (currentDialogue.ID == 36)
+            LoadDialogueByID(37);
+        else if (currentDialogue.ID == 37)
+            LoadDialogueByID(38);
+        else if (currentDialogue.ID == 38)
+            LoadDialogueByID(39);
+        else if (currentDialogue.ID == 39)
+            LoadDialogueByID(40);
+        else if (currentDialogue.ID == 40)
+            LoadDialogueByID(41);
+        else if (currentDialogue.ID == 41)
+            LoadDialogueByID(42);
+        else if (currentDialogue.ID == 42)
+            LoadDialogueByID(43);
+        else if (currentDialogue.ID == 43)
+            LoadDialogueByID(44);
+        else if (currentDialogue.ID == 44)
+            LoadDialogueByID(45);
+        else if (currentDialogue.ID == 45)
+            LoadDialogueByID(46);
+        else if (currentDialogue.ID == 46)
+            LoadDialogueByID(47);
+        else if (currentDialogue.ID == 47)
+            LoadDialogueByID(48);
+        else if (currentDialogue.ID == 48)
+            LoadDialogueByID(49);
+        else if (currentDialogue.ID == 49)
+            LoadDialogueByID(50);
+        else if (currentDialogue.ID == 50)
+            LoadDialogueByID(51);
+        else if (currentDialogue.ID == 51)
+            LoadDialogueByID(52);
+        else if (currentDialogue.ID == 52)
+            LoadDialogueByID(53);
+        else if (currentDialogue.ID == 53)
+            LoadDialogueByID(54);
+        else if (currentDialogue.ID == 54)
+            LoadDialogueByID(55);
+        else if (currentDialogue.ID == 55)
+            LoadDialogueByID(56);
+        else if (currentDialogue.ID == 56)
+            LoadDialogueByID(57);
+        else if (currentDialogue.ID == 57)
+            LoadDialogueByID(58);
+        else if (currentDialogue.ID == 58)
+            LoadDialogueByID(59);
+        else if (currentDialogue.ID == 59)
+            LoadDialogueByID(60);
         else
             Debug.Log("Fin du dialogue");
     }
