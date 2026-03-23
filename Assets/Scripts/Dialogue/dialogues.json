@@ -419,7 +419,604 @@
       "Texte": "Alors... guide-moi.",
       "Portrait": "UtaP1",
       "Fond": "FondHorsGrotte"
-    }
+    },
+    {
+      "ID": 61,
+      "Nom": "Utahime",
+      "Texte": "Viens. Il y a encore beaucoup de choses que tu dois voir.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 62,
+      "Nom": "Frida",
+      "Texte": "Cet endroit... je ne l'avais pas vu en arrivant.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 63,
+      "Nom": "Utahime",
+      "Texte": "Le Mont Lotus ne se révèle qu'à ceux qui sont prêts.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 64,
+      "Nom": "Frida",
+      "Texte": "Ces maisons... elles semblent anciennes, mais intactes.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 65,
+      "Nom": "Utahime",
+      "Texte": "Ici, le temps ne s'écoule pas comme ailleurs.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 66,
+      "Nom": "Frida",
+      "Texte": "Et ces gens... ils me regardent.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 67,
+      "Nom": "Utahime",
+      "Texte": "Ils ressentent ta présence. Comme moi.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 68,
+      "Nom": "Frida",
+      "Texte": "Il y a quelque chose de... différent ici.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 69,
+      "Nom": "Utahime",
+      "Texte": "Ce lieu n'est pas seulement un village.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 70,
+      "Nom": "Utahime",
+      "Texte": "C'est un passage. Un équilibre entre ce que tu étais... et ce que tu peux devenir.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 71,
+      "Nom": "Frida",
+      "Texte": "Je ne comprends pas encore tout ça...",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 72,
+      "Nom": "Utahime",
+      "Texte": "Tu comprendras. Avec le temps.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 73,
+      "Nom": "Narration",
+      "Texte": "Vous traversez lentement le village, bercé par le bruit du vent et des clochettes lointaines.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 74,
+      "Nom": "Utahime",
+      "Texte": "Chaque personne ici porte un poids.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 75,
+      "Nom": "Utahime",
+      "Texte": "Certains cherchent à guérir. D'autres à oublier.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 76,
+      "Nom": "Frida",
+      "Texte": "Et toi ? Pourquoi es-tu ici ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 77,
+      "Nom": "Utahime",
+      "Texte": "Moi ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 78,
+      "Nom": "Utahime",
+      "Texte": "Je suis là pour guider ceux qui arrivent.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 79,
+      "Nom": "Frida",
+      "Texte": "Alors... tu savais que j'allais venir ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 80,
+      "Nom": "Utahime",
+      "Texte": "Disons que... je t'attendais.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 81,
+      "Nom": "Utahime",
+      "Texte": "Mais dis-moi, Frida.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 82,
+      "Nom": "Utahime",
+      "Texte": "Pourquoi es-tu venue jusqu'ici ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 100,
+      "Nom": "Frida",
+      "Texte": "Je veux retrouver ce que j’ai perdu...",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 101,
+      "Nom": "Frida",
+      "Texte": "Pas seulement ma jambe... mais aussi qui j’étais.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 102,
+      "Nom": "Utahime",
+      "Texte": "Tu cherches donc à réparer le passé.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 103,
+      "Nom": "Utahime",
+      "Texte": "Mais le passé n’est pas toujours fait pour être retrouvé.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
 
+    {
+      "ID": 110,
+      "Nom": "Frida",
+      "Texte": "Je veux devenir plus fort.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 111,
+      "Nom": "Frida",
+      "Texte": "Je refuse de rester faible comme je le suis maintenant.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 112,
+      "Nom": "Utahime",
+      "Texte": "La force… est souvent née de la souffrance.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 113,
+      "Nom": "Utahime",
+      "Texte": "Mais encore faut-il être prêt à en payer le prix.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 120,
+      "Nom": "Utahime",
+      "Texte": "Peu importe ta réponse...",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 121,
+      "Nom": "Utahime",
+      "Texte": "Tu es ici pour une raison.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 122,
+      "Nom": "Utahime",
+      "Texte": "Mais le Mont Lotus ne donne rien sans épreuve.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 123,
+      "Nom": "Frida",
+      "Texte": "Une épreuve...?",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 124,
+      "Nom": "Utahime",
+      "Texte": "Oui.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 125,
+      "Nom": "Utahime",
+      "Texte": "Un défi qui révélera qui tu es vraiment.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 126,
+      "Nom": "Frida",
+      "Texte": "Et si j’échoue ?",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 127,
+      "Nom": "Utahime",
+      "Texte": "Alors tu resteras ici... comme les autres âmes perdues.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 128,
+      "Nom": "Frida",
+      "Texte": "...",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 129,
+      "Nom": "Utahime",
+      "Texte": "Mais si tu réussis...",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 130,
+      "Nom": "Utahime",
+      "Texte": "Tu obtiendras ce que tu es venue chercher.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 131,
+      "Nom": "Frida",
+      "Texte": "Alors je le ferai.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 132,
+      "Nom": "Utahime",
+      "Texte": "Bien.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 133,
+      "Nom": "Utahime",
+      "Texte": "Ton épreuve commence maintenant.",
+      "Portrait": "UtaP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 134,
+      "Nom": "???",
+      "Texte": "Ainsi… tu es arrivé jusqu’ici.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 135,
+      "Nom": "Frida",
+      "Texte": "Qui êtes-vous encore…?",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 136,
+      "Nom": "Gardien",
+      "Texte": "Je suis celui qui juge les nouveaux arrivants.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 137,
+      "Nom": "Gardien",
+      "Texte": "Ton épreuve est simple… en apparence.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 138,
+      "Nom": "Gardien",
+      "Texte": "Réponds correctement à mes questions… ou reste ici pour toujours.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 139,
+      "Nom": "Frida",
+      "Texte": "...",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 140,
+      "Nom": "Narration",
+      "Texte": "Que souhaitez-vous faire ?",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 200,
+      "Nom": "Narration",
+      "Texte": "Vous décidez d’explorer le village.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 201,
+      "Nom": "Narration",
+      "Texte": "Trois chemins s’offrent à vous.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 202,
+      "Nom": "Narration",
+      "Texte": "Vous prenez un chemin… mais revenez au même endroit.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 203,
+      "Nom": "Narration",
+      "Texte": "Encore un détour… le village semble vous observer.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 204,
+      "Nom": "Narration",
+      "Texte": "Après plusieurs tentatives… quelque chose change.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 205,
+      "Nom": "Frida",
+      "Texte": "Cet endroit… me fait tourner en rond.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 206,
+      "Nom": "Narration",
+      "Texte": "Au loin… un arbre étrange apparaît.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 207,
+      "Nom": "Frida",
+      "Texte": "… un arbre ?",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 208,
+      "Nom": "Frida",
+      "Texte": "Non… ce sont… des os…",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 209,
+      "Nom": "Narration",
+      "Texte": "Un arbre composé d’ossements se dresse devant vous.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 210,
+      "Nom": "Narration",
+      "Texte": "Une inscription y est gravée…",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 211,
+      "Nom": "Narration",
+      "Texte": "Bienvenu Remortel, vous êtes au Mont Lotus. Oui, vous êtes Remortel. Alors jeune arrivant, jeune Profane, apprenez de la Voix Argenté.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 212,
+      "Nom": "Frida",
+      "Texte": "... Remortel… Profane… Voix Argenté…",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 213,
+      "Nom": "Frida",
+      "Texte": "Je devrais retourner voir le gardien.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 214,
+      "Nom": "Narration",
+      "Texte": "Vous retournez voir le Gardien.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 215,
+      "Nom": "Gardien",
+      "Texte": "Alors… prêt à répondre ?",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 300,
+      "Nom": "Gardien",
+      "Texte": "Première question.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 301,
+      "Nom": "Gardien",
+      "Texte": "Certains etres peuvent revenir à la vie après la mort. Qui ?",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 310,
+      "Nom": "Gardien",
+      "Texte": "Faux.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 311,
+      "Nom": "Narration",
+      "Texte": "Une sensation glaciale vous envahit.",
+      "Portrait": "",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 320,
+      "Nom": "Gardien",
+      "Texte": "Correct.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 321,
+      "Nom": "Gardien",
+      "Texte": "Deuxième question.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 322,
+      "Nom": "Gardien",
+      "Texte": "Quel est votre rang à votre arrivée au Mont Lotus ?",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 330,
+      "Nom": "Gardien",
+      "Texte": "Faux.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 340,
+      "Nom": "Gardien",
+      "Texte": "Correct.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 341,
+      "Nom": "Gardien",
+      "Texte": "Dernière question.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 342,
+      "Nom": "Gardien",
+      "Texte": "Si vous cherchez la vérité… quelle est la voie à suivre ?",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 350,
+      "Nom": "Gardien",
+      "Texte": "Faux.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+
+    {
+      "ID": 360,
+      "Nom": "Gardien",
+      "Texte": "...",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 361,
+      "Nom": "Gardien",
+      "Texte": "Tu as compris.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    },
+    {
+      "ID": 362,
+      "Nom": "Gardien",
+      "Texte": "Ton épreuve est terminée.",
+      "Portrait": "MystereP1",
+      "Fond": "FondVillage"
+    }
   ]
 }
+

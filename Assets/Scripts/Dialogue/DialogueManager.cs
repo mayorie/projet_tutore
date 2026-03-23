@@ -25,7 +25,11 @@ public class DialogueManager : MonoBehaviour
 
     Dictionary<int, (string, int, string, int)> dialogueChoices = new Dictionary<int, (string, int, string, int)>
 {
-    { 300, ("Bien", 400, "Mal", 500) }
+    { 1000, ("Retrouver ce que j’ai perdu", 100, "Devenir plus fort", 110) },
+    { 2000, ("Explorer le village", 200, "Répondre aux questions", 300) },
+    { 3000, ("Humain", 310, "Remortel", 320) },
+    { 4000, ("Élu", 330, "Profane", 340) },
+    { 5000, ("Voix Dorée", 350, "Voix Argenté", 360) }
 };
     public int ObtenirIdDialogueActuel()
     {
@@ -239,6 +243,207 @@ public class DialogueManager : MonoBehaviour
             LoadDialogueByID(59);
         else if (currentDialogue.ID == 59)
             LoadDialogueByID(60);
+        else if (currentDialogue.ID == 60)
+            LoadDialogueByID(61);
+        else if (currentDialogue.ID == 61)
+            LoadDialogueByID(62);
+        else if (currentDialogue.ID == 62)
+            LoadDialogueByID(63);
+        else if (currentDialogue.ID == 63)
+            LoadDialogueByID(64);
+        else if (currentDialogue.ID == 64)
+            LoadDialogueByID(65);
+        else if (currentDialogue.ID == 65)
+            LoadDialogueByID(66);
+        else if (currentDialogue.ID == 66)
+            LoadDialogueByID(67);
+        else if (currentDialogue.ID == 67)
+            LoadDialogueByID(68);
+        else if (currentDialogue.ID == 68)
+            LoadDialogueByID(69);
+        else if (currentDialogue.ID == 69)
+            LoadDialogueByID(70);
+        else if (currentDialogue.ID == 70)
+            LoadDialogueByID(71);
+        else if (currentDialogue.ID == 71)
+            LoadDialogueByID(72);
+        else if (currentDialogue.ID == 72)
+            LoadDialogueByID(73);
+        else if (currentDialogue.ID == 73)
+            LoadDialogueByID(74);
+        else if (currentDialogue.ID == 74)
+            LoadDialogueByID(75);
+        else if (currentDialogue.ID == 75)
+            LoadDialogueByID(76);
+        else if (currentDialogue.ID == 76)
+            LoadDialogueByID(77);
+        else if (currentDialogue.ID == 77)
+            LoadDialogueByID(78);
+        else if (currentDialogue.ID == 78)
+            LoadDialogueByID(79);
+        else if (currentDialogue.ID == 79)
+            LoadDialogueByID(80);
+        else if (currentDialogue.ID == 80)
+            LoadDialogueByID(81);
+        else if (currentDialogue.ID == 81)
+            LoadDialogueByID(82);
+        else if (currentDialogue.ID == 82)
+            ShowChoices(1000);
+        else if (currentDialogue.ID == 100)
+            LoadDialogueByID(101);
+        else if (currentDialogue.ID == 101)
+            LoadDialogueByID(102);
+        else if (currentDialogue.ID == 102)
+            LoadDialogueByID(103);
+        else if (currentDialogue.ID == 103)
+            LoadDialogueByID(120);
+        else if (currentDialogue.ID == 110)
+            LoadDialogueByID(111);
+        else if (currentDialogue.ID == 111)
+            LoadDialogueByID(112);
+        else if (currentDialogue.ID == 112)
+            LoadDialogueByID(113);
+        else if (currentDialogue.ID == 113)
+            LoadDialogueByID(120);
+        else if (currentDialogue.ID == 120)
+            LoadDialogueByID(121);
+        else if (currentDialogue.ID == 121)
+            LoadDialogueByID(122);
+        else if (currentDialogue.ID == 122)
+            LoadDialogueByID(123);
+        else if (currentDialogue.ID == 123)
+            LoadDialogueByID(124);
+        else if (currentDialogue.ID == 124)
+            LoadDialogueByID(125);
+        else if (currentDialogue.ID == 125)
+            LoadDialogueByID(126);
+        else if (currentDialogue.ID == 126)
+            LoadDialogueByID(127);
+        else if (currentDialogue.ID == 127)
+            LoadDialogueByID(128);
+        else if (currentDialogue.ID == 128)
+            LoadDialogueByID(129);
+        else if (currentDialogue.ID == 129)
+            LoadDialogueByID(130);
+        else if (currentDialogue.ID == 130)
+            LoadDialogueByID(131);
+        else if (currentDialogue.ID == 131)
+            LoadDialogueByID(132);
+        else if (currentDialogue.ID == 132)
+            LoadDialogueByID(133);
+        // =======================
+        // ARRIVÉE DU GARDIEN
+        // =======================
+        else if (currentDialogue.ID == 133)
+            LoadDialogueByID(134);
+        else if (currentDialogue.ID == 134)
+            LoadDialogueByID(135);
+        else if (currentDialogue.ID == 135)
+            LoadDialogueByID(136);
+        else if (currentDialogue.ID == 136)
+            LoadDialogueByID(137);
+        else if (currentDialogue.ID == 137)
+            LoadDialogueByID(138);
+        else if (currentDialogue.ID == 138)
+            LoadDialogueByID(139);
+        else if (currentDialogue.ID == 139)
+            LoadDialogueByID(140);
+        else if (currentDialogue.ID == 140)
+            ShowChoices(2000);
+
+        // =======================
+        // EXPLORATION
+        // =======================
+        else if (currentDialogue.ID == 200)
+            LoadDialogueByID(201);
+        else if (currentDialogue.ID == 201)
+            LoadDialogueByID(202);
+        else if (currentDialogue.ID == 202)
+            LoadDialogueByID(203);
+        else if (currentDialogue.ID == 203)
+            LoadDialogueByID(204);
+        else if (currentDialogue.ID == 204)
+            LoadDialogueByID(205);
+        else if (currentDialogue.ID == 205)
+            LoadDialogueByID(206);
+        else if (currentDialogue.ID == 206)
+            LoadDialogueByID(207);
+        else if (currentDialogue.ID == 207)
+            LoadDialogueByID(208);
+        else if (currentDialogue.ID == 208)
+            LoadDialogueByID(209);
+        else if (currentDialogue.ID == 209)
+            LoadDialogueByID(210);
+        else if (currentDialogue.ID == 210)
+            LoadDialogueByID(211);
+        else if (currentDialogue.ID == 211)
+            LoadDialogueByID(212);
+        else if (currentDialogue.ID == 212)
+            LoadDialogueByID(213);
+        else if (currentDialogue.ID == 213)
+            LoadDialogueByID(214);
+        else if (currentDialogue.ID == 214)
+            LoadDialogueByID(215);
+        else if (currentDialogue.ID == 215)
+            LoadDialogueByID(300);
+
+        // =======================
+        // QUESTIONS
+        // =======================
+
+        // Q1
+        else if (currentDialogue.ID == 300)
+            LoadDialogueByID(301);
+        else if (currentDialogue.ID == 301)
+        {
+            ShowChoices(301);
+        }
+
+        // Mauvaise réponse Q1
+        else if (currentDialogue.ID == 310)
+            LoadDialogueByID(311);
+        else if (currentDialogue.ID == 311)
+            LoadDialogueByID(300); // boucle
+
+        // Bonne réponse Q1
+        else if (currentDialogue.ID == 320)
+            LoadDialogueByID(321);
+
+        // Q2
+        else if (currentDialogue.ID == 321)
+            LoadDialogueByID(322);
+        else if (currentDialogue.ID == 322)
+        {
+            ShowDialogue();
+            ShowChoices(321);
+        }
+
+        // Mauvaise réponse Q2
+        else if (currentDialogue.ID == 330)
+            LoadDialogueByID(300); // reset total
+
+        // Bonne réponse Q2
+        else if (currentDialogue.ID == 340)
+            LoadDialogueByID(341);
+
+        // Q3
+        else if (currentDialogue.ID == 341)
+            LoadDialogueByID(342);
+        else if (currentDialogue.ID == 342)
+        {
+            ShowDialogue();
+            ShowChoices(341);
+        }
+
+        // Mauvaise réponse Q3
+        else if (currentDialogue.ID == 350)
+            LoadDialogueByID(300); // reset
+
+        // Bonne fin
+        else if (currentDialogue.ID == 360)
+            LoadDialogueByID(361);
+        else if (currentDialogue.ID == 361)
+            LoadDialogueByID(362);
         else
             Debug.Log("Fin du dialogue");
     }
