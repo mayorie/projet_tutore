@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class ClimbingPlayer : MonoBehaviour
 {
@@ -88,18 +89,18 @@ public class ClimbingPlayer : MonoBehaviour
 
     void TerminerLaQuete()
     {
-        Debug.Log("Sommet atteint !");
-
-        // On change le message de l'UI pour la victoire
-        string messageVictoire = GameSettings.IsOneLegged
-            ? "INCROYABLE ! Ascension réussie à une jambe !"
-            : "Félicitations ! Vous avez réussi.";
-
-        ShowFeedback(messageVictoire);
-
-        ////////////////////////////////////////////////////////////
-        ////// ici ajout des elements pour la suite du jeu /////////
-        ////////////////////////////////////////////////////////////
+        
+        if (GameSettings.IsOneLegged)
+        {
+            DialogueStartData.startID = 1050;
+            SceneManager.LoadScene("DialogueScene");
+        }
+        else
+        {
+            DialogueStartData.startID = 2100;
+            SceneManager.LoadScene("DialogueScene");
+        }
+       
 
 
 

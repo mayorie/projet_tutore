@@ -17,9 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Back_up-Map_Village2.unity
     guid: f42ccd17e85dae84c9b1e76c2c79dfd0
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/SceneArbre.unity
     guid: 5a2dc3d65e8f2db4cb284cf3b6f5e2ce

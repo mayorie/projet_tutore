@@ -828,7 +828,7 @@
       "Nom": "Narration",
       "Texte": "Au loin… un arbre étrange apparaît.",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -836,7 +836,7 @@
       "Nom": "Frida",
       "Texte": "… un arbre ?",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -844,7 +844,7 @@
       "Nom": "Frida",
       "Texte": "Non… ce sont… des os…",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -852,7 +852,7 @@
       "Nom": "Narration",
       "Texte": "Un arbre composé d’ossements se dresse devant vous.",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -860,7 +860,7 @@
       "Nom": "Narration",
       "Texte": "Une inscription y est gravée…",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -868,7 +868,7 @@
       "Nom": "Narration",
       "Texte": "Bienvenu Remortel, vous êtes au Mont Lotus. Oui, vous êtes Remortel. Alors jeune arrivant, jeune Profane, apprenez de la Voix Argenté.",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -876,7 +876,7 @@
       "Nom": "Frida",
       "Texte": "... Remortel… Profane… Voix Argenté…",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -884,7 +884,7 @@
       "Nom": "Frida",
       "Texte": "Je devrais retourner voir le gardien.",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -892,7 +892,7 @@
       "Nom": "Narration",
       "Texte": "Vous retournez voir le Gardien.",
       "Portrait": "",
-      "Fond": "FondVillage"
+      "Fond": "FondArbreNain"
     },
 
     {
@@ -1010,13 +1010,1753 @@
       "Portrait": "MystereP1",
       "Fond": "FondVillage"
     },
-    {
-      "ID": 362,
-      "Nom": "Gardien",
-      "Texte": "Ton épreuve est terminée.",
-      "Portrait": "MystereP1",
-      "Fond": "FondVillage"
-    }
+	{
+  "ID": 362,
+  "Nom": "Narration",
+  "Texte": "Le silence retombe après la dernière réponse.",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 363,
+  "Nom": "Gardien",
+  "Texte": "…",
+  "Portrait": "MystereP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 364,
+  "Nom": "Gardien",
+  "Texte": "Intéressant.",
+  "Portrait": "MystereP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 365,
+  "Nom": "Frida",
+  "Texte": "… C’est bon ?",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 366,
+  "Nom": "Gardien",
+  "Texte": "Tu as répondu correctement.",
+  "Portrait": "MystereP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 367,
+  "Nom": "Gardien",
+  "Texte": "Mais comprendre… est différent de répéter.",
+  "Portrait": "MystereP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 368,
+  "Nom": "Frida",
+  "Texte": "…",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 369,
+  "Nom": "Gardien",
+  "Texte": "Continue d’avancer.",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 370,
+  "Nom": "Narration",
+  "Texte": "La présence disparaît aussi soudainement qu’elle était apparue.",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 371,
+  "Nom": "Narration",
+  "Texte": "Une autre présence, plus douce, s’approche.",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 372,
+  "Nom": "Utahime",
+  "Texte": "Tu t’en es bien sortie.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 373,
+  "Nom": "Frida",
+  "Texte": "Utahime…",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 374,
+  "Nom": "Frida",
+  "Texte": "Alors… c’était réel ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 375,
+  "Nom": "Utahime",
+  "Texte": "... Non.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 376,
+  "Nom": "Frida",
+  "Texte": "... Quoi ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 377,
+  "Nom": "Utahime",
+  "Texte": "C’était une épreuve.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 378,
+  "Nom": "Utahime",
+  "Texte": "Une manière de voir comment tu réagis face à l’inconnu.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 379,
+  "Nom": "Frida",
+  "Texte": "Donc… je ne risquais rien ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 380,
+  "Nom": "Utahime",
+  "Texte": "Pas comme tu l’imaginais.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 381,
+  "Nom": "Utahime",
+  "Texte": "Dis-moi… cette épreuve t’a-t-elle appris quelque chose ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 400,
+  "Nom": "Frida",
+  "Texte": "Oui… quelque chose m’a marqué.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 401,
+  "Nom": "Frida",
+  "Texte": "Cette… Voix Argenté.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 402,
+  "Nom": "Utahime",
+  "Texte": "Je vois.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 403,
+  "Nom": "Utahime",
+  "Texte": "Alors écoute bien.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+
+{
+  "ID": 410,
+  "Nom": "Frida",
+  "Texte": "Non… je ne comprends pas vraiment.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 411,
+  "Nom": "Utahime",
+  "Texte": "Alors dis-moi… qu’est-ce qui t’intrigue le plus ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+
+{
+  "ID": 430,
+  "Nom": "Frida",
+  "Texte": "Ce mot… Profane.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 431,
+  "Nom": "Utahime",
+  "Texte": "Un Profane… c’est ce que tu es actuellement.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 432,
+  "Nom": "Utahime",
+  "Texte": "Une personne nouvellement arrivée au Mont Lotus.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 433,
+  "Nom": "Utahime",
+  "Texte": "Quelqu’un qui ne perçoit encore qu’une infime partie de la vérité.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+
+{
+  "ID": 440,
+  "Nom": "Frida",
+  "Texte": "Remortel… ça veut dire quoi ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 441,
+  "Nom": "Utahime",
+  "Texte": "Un Remortel… est un être capable de revenir après la mort.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 442,
+  "Nom": "Utahime",
+  "Texte": "Mais ce retour n’est ni un miracle… ni un hasard.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 443,
+  "Nom": "Utahime",
+  "Texte": "Et pour l’instant… tu n’es pas prête à en comprendre les mécanismes.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+
+{
+  "ID": 450,
+  "Nom": "Utahime",
+  "Texte": "Maintenant… parlons de la Voix Argenté.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 451,
+  "Nom": "Utahime",
+  "Texte": "La Voix Argenté n’est pas une voix que l’on entend.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 452,
+  "Nom": "Utahime",
+  "Texte": "C’est une direction.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 453,
+  "Nom": "Utahime",
+  "Texte": "Une voie que ton être peut choisir de suivre.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 454,
+  "Nom": "Utahime",
+  "Texte": "Elle mène soit à l’évolution…",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 455,
+  "Nom": "Utahime",
+  "Texte": "Soit à l’acceptation.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 456,
+  "Nom": "Frida",
+  "Texte": "Deux chemins…",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 457,
+  "Nom": "Utahime",
+  "Texte": "Et aucun n’est plus facile que l’autre.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 458,
+  "Nom": "Utahime",
+  "Texte": "Mais tous deux mènent à une vérité.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 459,
+  "Nom": "Utahime",
+  "Texte": "La tienne.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 460,
+  "Nom": "Frida",
+  "Texte": "Je veux en savoir plus… sur la Voix Argenté.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 461,
+  "Nom": "Utahime",
+  "Texte": "Alors tu es prête à faire ce que tous les Profanes doivent faire.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 462,
+  "Nom": "Frida",
+  "Texte": "… Qu’est-ce que je dois faire ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 463,
+  "Nom": "Utahime",
+  "Texte": "Chercher.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 464,
+  "Nom": "Utahime",
+  "Texte": "La Voix Argenté ne se donne pas.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 465,
+  "Nom": "Utahime",
+  "Texte": "Elle se découvre.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 466,
+  "Nom": "Frida",
+  "Texte": "Et… je cherche quoi exactement ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 467,
+  "Nom": "Utahime",
+  "Texte": "Sous l’arbre d’os.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 468,
+  "Nom": "Utahime",
+  "Texte": "Une boîte y est cachée.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 469,
+  "Nom": "Frida",
+  "Texte": "Une boîte… ?",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 470,
+  "Nom": "Utahime",
+  "Texte": "Pour l’ouvrir… tu devras comprendre.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 471,
+  "Nom": "Utahime",
+  "Texte": "Le code est caché dans une vieille légende.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 472,
+  "Nom": "Frida",
+  "Texte": "Une légende…",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 473,
+  "Nom": "Utahime",
+  "Texte": "Souviens-toi.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 474,
+  "Nom": "Utahime",
+  "Texte": "Tout ce que tu as déjà entendu… a un sens ici.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 475,
+  "Nom": "Narration",
+  "Texte": "Utahime disparaît lentement.",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 476,
+  "Nom": "Frida",
+  "Texte": "… Bon.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 477,
+  "Nom": "Frida",
+  "Texte": "L’arbre d’os.",
+  "Portrait": "UtaP1",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 478,
+  "Nom": "Narration",
+  "Texte": "Frida se met en marche à travers le village silencieux.",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 479,
+  "Nom": "Narration",
+  "Texte": "Les chemins semblent étrangement familiers.",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 480,
+  "Nom": "Narration",
+  "Texte": "Après quelques détours…",
+  "Portrait": "",
+  "Fond": "FondVillage"
+},
+{
+  "ID": 481,
+  "Nom": "Narration",
+  "Texte": "Elle se tient à nouveau devant le petit arbre d’os.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 482,
+  "Nom": "Frida",
+  "Texte": "C’est ici…",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 483,
+  "Nom": "Narration",
+  "Texte": "Le sol semble légèrement déplacé à sa base.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 484,
+  "Nom": "Narration",
+  "Texte": "Frida s’agenouille et creuse doucement.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 485,
+  "Nom": "Narration",
+  "Texte": "Ses doigts heurtent quelque chose de dur.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 486,
+  "Nom": "Frida",
+  "Texte": "… Je l’ai.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 487,
+  "Nom": "Narration",
+  "Texte": "Une petite boîte ancienne apparaît sous la terre.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 488,
+  "Nom": "Narration",
+  "Texte": "Un mécanisme verrouillé y est gravé.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 489,
+  "Nom": "Frida",
+  "Texte": "Un code…",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 490,
+  "Nom": "Frida",
+  "Texte": "La légende…",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 491,
+  "Nom": "Narration",
+  "Texte": "Les mots résonnent dans son esprit.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 492,
+  "Nom": "Narration",
+  "Texte": "Remortel… Profane… Voix Argenté…",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 493,
+  "Nom": "Frida",
+  "Texte": "… C’est forcément lié.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 500,
+  "Nom": "Narration",
+  "Texte": "Une présence familière réapparaît derrière Frida.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 501,
+  "Nom": "Gardien",
+  "Texte": "Tu as trouvé la boîte.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 502,
+  "Nom": "Frida",
+  "Texte": "… Qui êtes-vous vraiment ?",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 503,
+  "Nom": "Gardien",
+  "Texte": "Je suis celui qui observe.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 504,
+  "Nom": "Gardien",
+  "Texte": "Et celui qui se souvient.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 505,
+  "Nom": "Frida",
+  "Texte": "… Alors explique-moi.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 506,
+  "Nom": "Gardien",
+  "Texte": "Très bien.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 507,
+  "Nom": "Gardien",
+  "Texte": "Écoute attentivement.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 508,
+  "Nom": "Gardien",
+  "Texte": "Il y a longtemps… un groupe de personnes entendit une voix venant de loin.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 509,
+  "Nom": "Gardien",
+  "Texte": "Tous étaient perdus. Brisés. Malheureux dans leur vie.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 510,
+  "Nom": "Gardien",
+  "Texte": "Guidés par cette voix… ils marchèrent.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 511,
+  "Nom": "Gardien",
+  "Texte": "Jusqu’à se retrouver au pied d’un arbre gigantesque.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 512,
+  "Nom": "Gardien",
+  "Texte": "Un arbre magnifique.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 513,
+  "Nom": "Gardien",
+  "Texte": "Et en le regardant… chacun y voyait de l’espoir.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 514,
+  "Nom": "Gardien",
+  "Texte": "Puis la nuit tomba.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 515,
+  "Nom": "Gardien",
+  "Texte": "Et ils virent la chose la plus belle au monde.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 516,
+  "Nom": "Gardien",
+  "Texte": "La lune.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 517,
+  "Nom": "Gardien",
+  "Texte": "Sa lumière se refléta sur les feuilles…",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 518,
+  "Nom": "Gardien",
+  "Texte": "Illuminant l’arbre d’un bleu majestueux.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 519,
+  "Nom": "Gardien",
+  "Texte": "C’est alors qu’ils comprirent.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 520,
+  "Nom": "Gardien",
+  "Texte": "Cet arbre… n’était pas fait de bois.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 521,
+  "Nom": "Gardien",
+  "Texte": "Mais d’os.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 522,
+  "Nom": "Gardien",
+  "Texte": "Un os gigantesque…",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 523,
+  "Nom": "Gardien",
+  "Texte": "La racine du monde.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 524,
+  "Nom": "Gardien",
+  "Texte": "Adel.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 525,
+  "Nom": "Gardien",
+  "Texte": "L’Arbre-Lune.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 526,
+  "Nom": "Gardien",
+  "Texte": "Les pèlerins restèrent auprès de l’arbre.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 527,
+  "Nom": "Gardien",
+  "Texte": "Jour et nuit.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 528,
+  "Nom": "Gardien",
+  "Texte": "Jusqu’à ce qu’un soir de pleine lune…",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 529,
+  "Nom": "Gardien",
+  "Texte": "Une présence apparaisse.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 530,
+  "Nom": "Gardien",
+  "Texte": "Une femme.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 531,
+  "Nom": "Gardien",
+  "Texte": "Aux traits de lapin… et à la lumière argentée.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 532,
+  "Nom": "Gardien",
+  "Texte": "Elle se nommait Luhna.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 533,
+  "Nom": "Gardien",
+  "Texte": "Déesse de l’évolution.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 534,
+  "Nom": "Gardien",
+  "Texte": "Mère du monde.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 535,
+  "Nom": "Gardien",
+  "Texte": "Elle appela les pèlerins… ses Sehr.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 536,
+  "Nom": "Gardien",
+  "Texte": "Les Sehr.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 537,
+  "Nom": "Gardien",
+  "Texte": "Les suivants de la Voix Argenté.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 538,
+  "Nom": "Gardien",
+  "Texte": "Ainsi naquit la Révérance Argenté.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 539,
+  "Nom": "Gardien",
+  "Texte": "La guilde de ceux qui suivent la Voix Argenté.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 540,
+  "Nom": "Narration",
+  "Texte": "Le silence retombe après le récit.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 541,
+  "Nom": "Frida",
+  "Texte": "…",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 542,
+  "Nom": "Frida",
+  "Texte": "Alors… cette voix… existe vraiment.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 543,
+  "Nom": "Gardien",
+  "Texte": "Maintenant, inverse l'histoire et elle se montrera.",
+  "Portrait": "MystereP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 550,
+  "Nom": "Narration",
+  "Texte": "Frida fixe la boîte un long moment, hésitante.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 551,
+  "Nom": "Narration",
+  "Texte": "Ses mains tremblent légèrement en s'approchant du couvercle.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 552,
+  "Nom": "Frida",
+  "Texte": "… D'accord… voyons ce que tu caches.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 553,
+  "Nom": "Narration",
+  "Texte": "Elle entre le code avec précaution, se souvenant de la vieille légende.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 554,
+  "Nom": "Narration",
+  "Texte": "Un déclic métallique résonne doucement. Le couvercle s’ouvre et révèle un bracelet délicatement sculpté.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 555,
+  "Nom": "Frida",
+  "Texte": "… Un bracelet…",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 556,
+  "Nom": "Narration",
+  "Texte": "Elle glisse le bracelet autour de son poignet. Une chaleur étrange envahit son cœur et une présence invisible semble l’entourer.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 557,
+  "Nom": "Voix",
+  "Texte": "Marche… suis le chemin… ne t’arrête pas…",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 558,
+  "Nom": "Frida",
+  "Texte": "Qui… qui parle ?",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 559,
+  "Nom": "Narration",
+  "Texte": "La voix ne répond pas, mais son rythme intérieur s’aligne sur celle-ci. Utahime apparaît au loin, lui souriant doucement.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 560,
+  "Nom": "Utahime",
+  "Texte": "Tu entends maintenant, n’est-ce pas ? Suis la voix, elle te guidera.",
+  "Portrait": "UtaP1",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 561,
+  "Nom": "Narration",
+  "Texte": "Frida avance, chaque pas est un effort monumental. Sa jambe unique tremble sous le poids de son corps, mais ses deux bâtons l’aident à progresser. Le chemin est étroit et sinueux, les ombres dansent autour d’elle.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 562,
+  "Nom": "Narration",
+  "Texte": "La Voix résonne dans son esprit, plus insistante, plus intime, presque comme un murmure à l’intérieur de son âme.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 563,
+  "Nom": "Voix",
+  "Texte": "Avance… avance sans peur… ne doute pas…",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 564,
+  "Nom": "Frida",
+  "Texte": "Pourquoi… pourquoi je fais tout ça ? Pour ma jambe ? Pour moi ? Est-ce que mon existence se résume à ça ?",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 565,
+  "Nom": "Narration",
+  "Texte": "Chaque pas est douloureux, mais son esprit ne cesse de réfléchir. Elle sent que ce chemin n’est pas seulement physique : il met à l’épreuve son cœur et sa volonté.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 566,
+  "Nom": "Narration",
+  "Texte": "Frida s’arrête un instant, haletante, et se demande ce qu’elle souhaite vraiment : suivre la voie de l’évolution pour devenir plus forte… ou apprendre à s’accepter telle qu’elle est, malgré ses pertes.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 567,
+  "Nom": "Narration",
+  "Texte": "Dans le silence du sentier, elle entend sa propre voix intérieure réfléchir : « Je peux évoluer… mais suis-je prête à changer tout ce que je suis ? Ou dois-je m’accepter et trouver la paix ? »",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+  "ID": 568,
+  "Nom": "Narration",
+  "Texte": "Finalement, elle prend une décision… un choix qui déterminera le chemin à suivre.",
+  "Portrait": "",
+  "Fond": "FondArbreNain"
+},
+{
+    "ID": 1000,
+    "Nom": "Narration",
+    "Texte": "Une voix douce résonne dans son esprit, appelant Frida vers Adel, l'Arbre Lune.",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+},
+{
+    "ID": 1001,
+    "Nom": "Frida",
+    "Texte": "Cette voix… mais pourquoi maintenant ? Pourquoi moi ?",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1002,
+    "Nom": "Narration",
+    "Texte": "Elle serre ses bâtons et s'apprête à avancer, consciente de chaque pas qu'elle doit poser avec sa seule jambe.",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1003,
+    "Nom": "Frida",
+    "Texte": "Ma jambe… est-ce que je peux vraiment y arriver ? Et si je tombais ?",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1004,
+    "Nom": "Voix",
+    "Texte": "Frida… avance… chaque pas est un pas vers toi-même…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1005,
+    "Nom": "Frida",
+    "Texte": "Je sens le vent… il m’oppose une résistance… mais je dois continuer…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1006,
+    "Nom": "Narration",
+    "Texte": "Les feuilles bruissent, la lumière filtre à travers les arbres, dessinant des motifs mouvants sur le sol humide et irrégulier.",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1007,
+    "Nom": "Frida",
+    "Texte": "Chaque pas me coûte… mais je sens une force en moi, légère, qui m’encourage.",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1008,
+    "Nom": "Voix",
+    "Texte": "Ne doute pas… ressens ton corps, écoute ton souffle… tu es plus forte que tu ne le crois…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1009,
+    "Nom": "Frida",
+    "Texte": "Oui… chaque pas me rapproche… je dois suivre cette voix, même sans savoir où elle mène…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1010,
+    "Nom": "Narration",
+    "Texte": "Les rochers et les racines barrent son chemin, mais Frida se concentre, utilise ses bâtons, et continue à avancer avec persévérance.",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1011,
+    "Nom": "Frida",
+    "Texte": "Le sol est irrégulier, je glisse… je tombe presque… mais je me relève, je dois avancer…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1012,
+    "Nom": "Voix",
+    "Texte": "Chaque effort compte… chaque pas te transforme…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1013,
+    "Nom": "Frida",
+    "Texte": "La lumière change… je crois voir un éclat au loin… est-ce Adel ?",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1014,
+    "Nom": "Narration",
+    "Texte": "La brise transporte des senteurs de terre humide et de fleurs inconnues. Frida sent ses muscles protester, mais son cœur la pousse en avant.",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1015,
+    "Nom": "Frida",
+    "Texte": "Je dois dépasser ma peur… dépasser ma douleur…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1016,
+    "Nom": "Voix",
+    "Texte": "Frida… écoute la lumière… laisse ton cœur guider tes pas…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1017,
+    "Nom": "Narration",
+    "Texte": "Les derniers mètres sont les plus difficiles. Le vent se fait plus fort, les racines plus traîtresses, mais Frida avance, chaque pas une victoire sur elle-même.",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1018,
+    "Nom": "Frida",
+    "Texte": "J’ai peur… mais je sens aussi quelque chose de chaud et doux en moi… comme une main invisible qui me pousse…",
+    "Portrait": "",
+    "Fond": "FondArbreNain"
+  },
+  {
+    "ID": 1019,
+    "Nom": "Narration",
+    "Texte": "Enfin, la silhouette majestueuse de l’Arbre Lune se dessine devant elle, imposante et lumineuse. La lumière se reflète sur les os de l’arbre, créant un halo bleu magique.",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1020,
+    "Nom": "Frida",
+    "Texte": "C’est… incroyable… si grand, si vivant…",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1021,
+    "Nom": "Narration",
+    "Texte": "Frida s’approche doucement, inspirant les senteurs étranges mais apaisantes qui émanent de l’arbre.",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1022,
+    "Nom": "Frida",
+    "Texte": "Chaque feuille… chaque racine… c’est comme si l’arbre me regardait, me comprenait…",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1023,
+    "Nom": "Luhna",
+    "Texte": "Frida… je connais ta douleur… ta jambe… ton chemin difficile…",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1024,
+    "Nom": "Luhna",
+    "Texte": "Mais sache que ta valeur ne se mesure pas à ton corps… à ce que tu crois avoir perdu…",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1025,
+    "Nom": "Frida",
+    "Texte": "Alors… je ne suis pas seulement ma jambe… je peux exister malgré elle…",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1026,
+    "Nom": "Luhna",
+    "Texte": "Exactement… l’acceptation commence ici… dans ton cœur… et dans chaque pas que tu choisis de faire pour toi-même.",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1027,
+    "Nom": "Luhna",
+    "Texte": "Pour que tu comprennes pleinement, je te propose un test symbolique… un mont illusoire, à gravir avec ton corps tel qu’il est, pour que ton esprit accepte ta condition.",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1028,
+    "Nom": "Frida",
+    "Texte": "Un mont… je dois le gravir avec ma seule jambe… c’est ça le test ?",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1029,
+    "Nom": "Luhna",
+    "Texte": "Oui… mais ne pense pas à la douleur… pense à toi… à ta force… à ton acceptation…",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1030,
+    "Nom": "Narration",
+    "Texte": "Frida ferme les yeux, respire profondément, sent ses muscles tendus mais son cœur calme, et se prépare pour ce voyage symbolique.",
+    "Portrait": "",
+    "Fond": "FondArbre"
+  },
+  {
+    "ID": 1150,
+    "Nom": "Narration",
+    "Texte": "Frida s'arrête un instant sur le chemin escarpé, inspirant profondément l'air pur et léger du mont illusoire.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1151,
+    "Nom": "Frida",
+    "Texte": "Chaque pas me coûte… mais je dois réfléchir… pourquoi est-ce que je me bats vraiment ?",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1152,
+    "Nom": "Voix",
+    "Texte": "Regarde en toi, Frida… je vais te montrer des fragments de ton passé… tes doutes, tes peurs…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1153,
+    "Nom": "Narration",
+    "Texte": "Des images apparaissent : elle, hésitante, face à des choix impossibles ; elle, doutant de ses capacités, rejetant ses propres limites.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1154,
+    "Nom": "Luhna",
+    "Texte": "Chaque moment, chaque doute, chaque douleur… tout cela fait partie de toi… et tout est digne d’acceptation.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1155,
+    "Nom": "Frida",
+    "Texte": "Alors… je ne suis pas seulement ma jambe… je suis… plus que ça… je suis mes choix, mes efforts, ma force…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1156,
+    "Nom": "Voix",
+    "Texte": "Exact… ton identité n’est pas limitée à ce que tu crois être tes défauts… elle est dans ton courage, ton cœur, ton esprit.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1157,
+    "Nom": "Frida",
+    "Texte": "Être entière… c’est accepter chaque partie de moi, même celle qui me semble fragile…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1158,
+    "Nom": "Narration",
+    "Texte": "Elle reprend son souffle, ferme les yeux, et sent chaque muscle et chaque os coopérer, guidée par la voix intérieure et la lumière de Luhna.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1159,
+    "Nom": "Frida",
+    "Texte": "Oui… je peux continuer… je peux être moi, entière, malgré tout…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1200,
+    "Nom": "Narration",
+    "Texte": "Chaque pas sur le mont illusoire devient plus léger… chaque souffle un triomphe silencieux. La pente raide se transforme en une danse de courage et de persévérance.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1201,
+    "Nom": "Voix",
+    "Texte": "Vois comme tu avances… chaque pas est la preuve de ton acceptation…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1202,
+    "Nom": "Luhna",
+    "Texte": "Frida… sens ton cœur… ressens ta force… tu es exactement là où tu dois être…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1203,
+    "Nom": "Frida",
+    "Texte": "Chaque pierre… chaque racine… chaque souffle… je le sens… je suis… entière…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1204,
+    "Nom": "Narration",
+    "Texte": "Enfin, elle atteint le sommet. La vue est vaste, infinie. Le ciel et le sol se confondent dans une lumière douce et bleutée.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1205,
+    "Nom": "Frida",
+    "Texte": "Je suis moi… entière… malgré ma jambe, malgré mes faiblesses… je suis complète…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1206,
+    "Nom": "Voix",
+    "Texte": "Oui… tu t’es acceptée… tu es maintenant prête à vivre pleinement…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1207,
+    "Nom": "Narration",
+    "Texte": "Une lumière enveloppe Frida, puis tout s’efface doucement, laissant place à l’obscurité bienveillante du FondNoir.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1250,
+    "Nom": "Narration",
+    "Texte": "Frida renaît au Mont Lotus. Elle est devenue un membre Sehr de l’Ordre, guidant les nouveaux venus avec douceur et patience.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1251,
+    "Nom": "Frida",
+    "Texte": "Maintenant, je suis là pour accueillir… pour guider… pour transmettre la voix Argenté…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 1252,
+    "Nom": "Voix",
+    "Texte": "Ta lumière vit en toi… continue de briller, Frida… et de guider ceux qui cherchent leur chemin…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2000,
+    "Nom": "Voix",
+    "Texte": "Frida… viens… avance… ton chemin ne s’arrête pas ici…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2001,
+    "Nom": "Frida",
+    "Texte": "Cette voix… encore… elle m’appelle… mais pourquoi…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2002,
+    "Nom": "Narration",
+    "Texte": "Frida avance lentement, portée par quelque chose de plus fort que sa peur.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2003,
+    "Nom": "Frida",
+    "Texte": "Je pourrais m’accepter… mais… et si je pouvais devenir plus ?",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2004,
+    "Nom": "Voix",
+    "Texte": "Évoluer… changer… devenir autre… es-tu prête à abandonner ce que tu es ?",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2005,
+    "Nom": "Frida",
+    "Texte": "Je… je ne sais pas… mais je ne veux plus être limitée…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2006,
+    "Nom": "Narration",
+    "Texte": "Une lumière douce apparaît, révélant la présence de Luhna.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2007,
+    "Nom": "Luhna",
+    "Texte": "Frida… tu cherches l’évolution… tu refuses de rester telle que tu es…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2008,
+    "Nom": "Frida",
+    "Texte": "Oui… je veux avancer… je veux devenir plus forte…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2009,
+    "Nom": "Luhna",
+    "Texte": "Alors écoute bien… évoluer, ce n’est pas fuir… c’est transformer…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2010,
+    "Nom": "Luhna",
+    "Texte": "Tu portes une douleur… une absence… mais je peux te donner autre chose…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2011,
+    "Nom": "Frida",
+    "Texte": "Tu peux… me rendre une jambe… ?",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2012,
+    "Nom": "Luhna",
+    "Texte": "Pas celle que tu as perdue… mais une nouvelle… un symbole d’évolution…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2013,
+    "Nom": "Narration",
+    "Texte": "Une lumière argentée entoure Frida. Une sensation étrange parcourt son corps.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2014,
+    "Nom": "Narration",
+    "Texte": "Là où il n’y avait rien… une nouvelle jambe apparaît… légère… différente… vivante.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2015,
+    "Nom": "Frida",
+    "Texte": "… Une jambe… mais… elle est différente…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2016,
+    "Nom": "Luhna",
+    "Texte": "Une jambe de lapin… symbole de vitesse… d’instinct… d’évolution…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2017,
+    "Nom": "Frida",
+    "Texte": "Je… je peux bouger… plus facilement…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2018,
+    "Nom": "Narration",
+    "Texte": "Frida fait un pas… puis un autre… son corps réagit différemment… plus fluide… plus rapide.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2019,
+    "Nom": "Frida",
+    "Texte": "C’est… incroyable… je n’ai plus cette douleur…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2020,
+    "Nom": "Luhna",
+    "Texte": "Mais souviens-toi… évoluer a un prix… tu dois comprendre ce que cela signifie…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2021,
+    "Nom": "Frida",
+    "Texte": "Je suis prête… je veux comprendre…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2022,
+    "Nom": "Luhna",
+    "Texte": "Alors prouve-le… un mont t’attend… un mont que tu graviras avec cette nouvelle forme…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2023,
+    "Nom": "Narration",
+    "Texte": "Le monde se transforme autour de Frida. Un mont apparaît, imposant, silencieux.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2024,
+    "Nom": "Frida",
+    "Texte": "Avec cette jambe… je peux y arriver… je peux aller plus loin…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2025,
+    "Nom": "Voix",
+    "Texte": "Alors avance… évolue… deviens ce que tu cherches à être…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2100,
+    "Nom": "Narration",
+    "Texte": "Frida avance sur le mont illusoire. Ses pas sont rapides, précis, presque instinctifs.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2101,
+    "Nom": "Frida",
+    "Texte": "C’est… si facile… mon corps répond parfaitement…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2102,
+    "Nom": "Narration",
+    "Texte": "Elle bondit de pierre en pierre, sa jambe de lapin absorbant les chocs, lui donnant une vitesse et une agilité nouvelles.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2103,
+    "Nom": "Frida",
+    "Texte": "Je ne ressens plus cette douleur… je suis… libre…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2104,
+    "Nom": "Voix",
+    "Texte": "Tu évolues… tu abandonnes tes anciennes limites…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2105,
+    "Nom": "Narration",
+    "Texte": "La montée devient presque naturelle. Là où chaque pas était une épreuve, elle devient maintenant une ascension fluide.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2106,
+    "Nom": "Frida",
+    "Texte": "Alors c’est ça… évoluer… devenir autre chose…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2107,
+    "Nom": "Luhna",
+    "Texte": "Tu comprends… tu as choisi de te transformer… et d’avancer au-delà de ce que tu étais…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2108,
+    "Nom": "Narration",
+    "Texte": "En quelques instants, Frida atteint le sommet du mont illusoire.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2109,
+    "Nom": "Frida",
+    "Texte": "Déjà… ? Je… j’ai réussi…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2110,
+    "Nom": "Voix",
+    "Texte": "Oui… car tu as accepté de changer… de devenir plus…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2111,
+    "Nom": "Frida",
+    "Texte": "Mais… est-ce que je suis encore la même personne… ?",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2112,
+    "Nom": "Luhna",
+    "Texte": "Tu es toujours toi… mais transformée… l’évolution ne remplace pas… elle transcende…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2113,
+    "Nom": "Narration",
+    "Texte": "Une lumière argentée entoure Frida. Son corps change doucement, s’adaptant à cette nouvelle forme.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2114,
+    "Nom": "Frida",
+    "Texte": "Mon corps… il change encore…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2115,
+    "Nom": "Narration",
+    "Texte": "Ses sens s’aiguisent. Son équilibre devient parfait. Sa silhouette se transforme… plus agile… plus animale…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2116,
+    "Nom": "Voix",
+    "Texte": "Tu deviens ce que tu étais destinée à être… une chimère de volonté et d’évolution…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2117,
+    "Nom": "Frida",
+    "Texte": "Je… je ressens tout différemment… le monde… moi-même…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2118,
+    "Nom": "Luhna",
+    "Texte": "Bienvenue, Frida… parmi les êtres qui ont choisi d’évoluer…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2119,
+    "Nom": "Narration",
+    "Texte": "Le monde illusoire disparaît lentement, laissant place au Mont Lotus.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2120,
+    "Nom": "Narration",
+    "Texte": "Frida ne repart pas. Elle reste.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2121,
+    "Nom": "Frida",
+    "Texte": "Je ne veux plus fuir… je veux comprendre… apprendre… évoluer encore…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2122,
+    "Nom": "Narration",
+    "Texte": "Elle devient Sehr, membre de l’Ordre du Mont Lotus.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2123,
+    "Nom": "Narration",
+    "Texte": "Mais contrairement aux autres, elle ne guide pas les nouveaux… elle observe… elle enseigne…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2124,
+    "Nom": "Narration",
+    "Texte": "Frida devient une Sage de l’Ordre, une voix de réflexion et de transformation.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2125,
+    "Nom": "Narration",
+    "Texte": "Avec le temps, elle est reconnue comme une Grande Prêtresse de Luhna.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2126,
+    "Nom": "Voix",
+    "Texte": "Tu es devenue plus que ce que tu étais… plus que ce que tu pensais être…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2127,
+    "Nom": "Narration",
+    "Texte": "Son corps finit par se stabiliser… une forme hybride… humaine et lapine… symbole de son évolution.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2128,
+    "Nom": "Frida",
+    "Texte": "Je suis… différente… mais je suis toujours moi…",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  },
+  {
+    "ID": 2129,
+    "Nom": "Narration",
+    "Texte": "Ainsi naquit Frida, la Chimère Argentée… Sage du Mont Lotus… et voix vivante de l’évolution.",
+    "Portrait": "",
+    "Fond": "FondNoir"
+  }
   ]
 }
 
