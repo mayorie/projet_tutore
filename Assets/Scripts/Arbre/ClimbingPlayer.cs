@@ -92,7 +92,7 @@ public class ClimbingPlayer : MonoBehaviour
         
         if (GameSettings.IsOneLegged)
         {
-            DialogueStartData.startID = 1050;
+            DialogueStartData.startID = 1150;
             SceneManager.LoadScene("DialogueScene");
         }
         else

@@ -7,6 +7,8 @@ using UnityEngine.SceneManagement;
 public class DialogueManager : MonoBehaviour
 {
     public TextAsset dialogueJSON;
+    public MusicManager musicManager;
+    public AudioClip musicFin;
 
     public TextMeshProUGUI nomText;
     public TextMeshProUGUI dialogueText;
@@ -55,6 +57,7 @@ public class DialogueManager : MonoBehaviour
 
     void LoadDialogueByID(int id)
     {
+        musicManager.PlayMusic();
         foreach (DialogueLine d in data.dialogues)
         {
             if (d.ID == id)
@@ -135,6 +138,17 @@ public class DialogueManager : MonoBehaviour
         else if (id == 493) LoadDialogueByID(500);
         else if (id == 543) SceneManager.LoadScene("SampleScene");
         else if (id == 568) ShowChoices(8000);
+        else if (id == 1159) LoadDialogueByID(1200);
+        else if (id == 1150)
+        {
+            musicManager.ChangeMusic(musicFin);
+            LoadDialogueByID(1151);
+        }
+        else if (id == 2100)
+        {
+            musicManager.ChangeMusic(musicFin);
+            LoadDialogueByID(2101);
+        }
         else if (id == 1030)
         {
             GameSettings.IsOneLegged = true;
@@ -145,20 +159,21 @@ public class DialogueManager : MonoBehaviour
             GameSettings.IsOneLegged = false;
             SceneManager.LoadScene("SceneArbre");
         }
-        else if (id == 2130 || id == 1253) 
+        else if (id == 2130 || id == 1253)
         {
+            musicManager.StopMusic();
             Application.Quit();
 
-        // Pour que ça marche dans l'éditeur Unity
-        #if UNITY_EDITOR
+            // Pour que ça marche dans l'éditeur Unity
+#if UNITY_EDITOR
             UnityEditor.EditorApplication.isPlaying = false;
-        #endif
+#endif
         }
 
 
 
-                // LA LOGIQUE GÉNÉRIQUE 
-                // Si l'ID n'est pas une exception ci-dessus, on passe simplement au suivant
+        // LA LOGIQUE GÉNÉRIQUE 
+        // Si l'ID n'est pas une exception ci-dessus, on passe simplement au suivant
         else
         {
             LoadDialogueByID(id + 1);
